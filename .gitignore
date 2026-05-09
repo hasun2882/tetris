@@ -1,0 +1,15 @@
+# 민감 정보
+.env
+.env.*
+!.env.example
+
+# 시스템
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
